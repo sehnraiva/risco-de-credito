@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="576pt" height="151.2pt" viewBox="0 0 576 151.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 151.2 
+L 576 151.2 
+L 576 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 138.3875 139.32 
+L 564.12 139.32 
+L 564.12 27.478125 
+L 138.3875 27.478125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 138.3875 32.561847 
+L 508.589674 32.561847 
+L 508.589674 73.715783 
+L 138.3875 73.715783 
+z
+" clip-path="url(#p8df99d0ab8)" style="fill: #c9ced6"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 138.3875 93.082342 
+L 435.247734 93.082342 
+L 435.247734 134.236278 
+L 138.3875 134.236278 
+z
+" clip-path="url(#p8df99d0ab8)" style="fill: #257de0"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #191919" x="134.8875" y="57.317956" transform="rotate(-0 134.8875 57.317956)">Regra: nenhum atraso</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #191919" x="134.8875" y="117.838451" transform="rotate(-0 134.8875 117.838451)">Modelo</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="514.589674" y="55.996237" transform="rotate(-0 514.589674 55.996237)">8,1%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="441.247734" y="116.516732" transform="rotate(-0 441.247734 116.516732)">6,5%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Segoe UI', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #191919" x="138.3875" y="21.478125" transform="rotate(-0 138.3875 21.478125)">Calote entre os aprovados, aprovando 54,8% dos pedidos (dados fictícios)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8df99d0ab8">
+   <rect x="138.3875" y="27.478125" width="425.7325" height="111.841875"/>
+  </clipPath>
+ </defs>
+</svg>
